@@ -1,0 +1,2 @@
+Welcome to the NetworkEngineer wiki!
+This is basically a collection of Cisco Configurations That I have made. Most of them are run on GNS3. The Cisco IOS version is mostly 15 and above. However some version 12 maybe also inside.
